@@ -56,6 +56,3 @@ The script can be run again, for example to add a plugin.
 ## What does not work
 
 - **SSL Download Manager 1.6.10**: it installs (when the installer is run with `WINEDLLOVERRIDES="powershell.exe="`), but the application exits on startup (`exit 3`). The script does not handle it. Untested idea: download the plugin installers from your SSL account on the web.
-# archlinux-music-setup
-# archlinux-music-setup
-# archlinux-music-setup
